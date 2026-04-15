@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "825624248233",
+    "project_id": "seslisehir-6e2c8",
+    "storage_bucket": "seslisehir-6e2c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:825624248233:android:6cf46eee230c02f6fb4eb8",
+        "android_client_info": {
+          "package_name": "com.example.sesli_sehir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbJDQg1ri3T2eD4D4-CTu5Bq2XTE4sYm0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
